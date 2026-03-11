@@ -1,0 +1,14 @@
+order_id,customer_id,order_date,product,category,quantity,price,status,country
+1001,98765,2025-01-15,Wireless Mouse,Electronics,2,29.99,completed,PK
+1002,54321,2025-01-16,USB-C Charger,Electronics,1,19.50,completed,PK
+1003,11223,2025-01-17,Running Shoes,Clothing,1,89.00,completed,SA
+1004,44556,,Coffee Mug,Home,3,12.99,pending,PK
+1005,77889,2025-01-18,Bluetooth Speaker,Electronics,1,59.99,cancelled,AE
+1006,99001,2025-01-19,Laptop Stand,Accessories,1,,completed,PK
+1007,22334,2025-01-20,T-shirt,Clothing,5,15.00,completed,PK
+1008,66778,2025-01-21,HDMI Cable,Electronics,4,9.99,completed,PK
+1009,33445,2025-01-22,Water Bottle,Home,2,24.50,completed,PK
+1010,88990,2025-01-23,Desk Lamp,Home,1,34.99,shipped,IN
+1011,12345,2025-01-24,Wireless Keyboard,Electronics,1,49.99,completed,PK
+1012,67890,,Phone Case,Accessories,3,14.99,pending,PK
+1013,45678,2025-01-25,Backpack,Clothing,1,79.00,completed,SA
